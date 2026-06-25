@@ -1,0 +1,6 @@
+aiogram==3.28.2
+SQLAlchemy==2.0.50
+asyncpg==0.31.0
+aiosqlite==0.22.1
+aiohttp==3.13.3
+python-dotenv==1.2.2
